@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@drawable/bg"
+        app:title="QuizzApp"
+        app:titleTextColor="@android:color/white" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        tools:context=".ui.QuestionActivity">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="top|center"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/question_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="25sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                tools:text="Which country does this flag belong to?">
+
+            </TextView>
+
+            <ImageView
+                android:id="@+id/image_flag"
+                android:layout_width="183dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="15dp"
+                android:contentDescription="@string/image_flag"
+                tools:src="@drawable/sy">
+
+            </ImageView>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="10">
+
+                <ProgressBar
+                    android:id="@+id/progress_bar"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="9"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:max="10"
+                    android:minHeight="50dp"
+                    android:indeterminate="false"
+                    tools:progress="7">
+
+                </ProgressBar>
+
+                <TextView
+                    android:id="@+id/text_view_progress"
+                    android:layout_marginStart="5dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    tools:text="0/10"
+                    android:textSize="15sp"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_vertical">
+
+                </TextView>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/text_view_option_one"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                tools:text="Option 1"
+                android:textColor="@android:color/darker_gray"
+                android:background="@drawable/default_option_border_bg"
+                android:layout_marginTop="10dp"
+                android:minHeight="50dp">
+
+            </TextView>
+            <TextView
+                android:id="@+id/text_view_option_two"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                tools:text="Option 2"
+                android:textColor="@android:color/darker_gray"
+                android:background="@drawable/default_option_border_bg"
+                android:layout_marginTop="10dp"
+                android:minHeight="50dp">
+
+            </TextView>
+            <TextView
+                android:id="@+id/text_view_option_three"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                tools:text="Option 3"
+                android:textColor="@android:color/darker_gray"
+                android:background="@drawable/default_option_border_bg"
+                android:layout_marginTop="10dp"
+                android:minHeight="50dp">
+
+            </TextView>
+            <TextView
+                android:id="@+id/text_view_option_four"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                tools:text="Option 4"
+                android:textColor="@android:color/darker_gray"
+                android:background="@drawable/default_option_border_bg"
+                android:layout_marginTop="10dp"
+                android:minHeight="50dp">
+
+            </TextView>
+            <com.google.android.material.button.MaterialButton
+                android:layout_marginTop="10dp"
+                android:id="@+id/button_check"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/check"
+                android:hapticFeedbackEnabled="true"
+                android:textColor="#FFF8F5"
+                android:textSize="16sp"
+                android:paddingStart="32dp"
+                android:paddingEnd="32dp"
+                android:background="@drawable/pre_button_bg"
+                app:backgroundTint="@null"
+                app:rippleColor="#25000000"
+                android:elevation="2dp"
+                android:stateListAnimator="@null">
+
+            </com.google.android.material.button.MaterialButton>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

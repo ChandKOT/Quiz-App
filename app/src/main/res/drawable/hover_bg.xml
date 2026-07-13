@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Premium Gradient (Deep violet to midnight blue) -->
+    <gradient
+        android:startColor="#F00C68"
+        android:endColor="#F43A07"
+        android:angle="135"
+        android:type="linear"/>
+
+    <!-- Smooth, modern pill-shaped corners -->
+    <corners android:radius="18dp"/>
+
+    <!-- Suble inner glow border effect -->
+    <stroke
+        android:width="2dp"
+        android:color="#E53935"/>
+</shape>

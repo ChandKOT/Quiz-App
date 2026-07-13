@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">QuizzApp</string>
+    <string name="quiz_app">Quiz App</string>
+    <string name="welcome">Welcome</string>
+    <string name="name">Name</string>
+    <string name="image_flag">Image Flag</string>
+    <string name="check">Check</string>
+    <string name="start">Start</string>
+    <string name="finish">Finish</string>
+</resources>

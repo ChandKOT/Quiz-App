@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- LAYER 1: The Gradient Border (Outer Shape) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="@color/white"
+                android:centerColor="@color/white"
+                android:endColor="@color/white"
+                android:angle="0" />
+            <corners android:radius="1dp" />
+        </shape>
+    </item>
+
+    <!-- LAYER 2: The Inner Dark Background -->
+    <!-- An inset of 2dp leaves exactly a 2dp gradient border showing around it -->
+    <item
+        android:top="1.0dp"
+        android:bottom="0dp"
+        android:left="0dp"
+        android:right="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#066CC3"
+                android:endColor="#066CC3"
+                android:angle="135"
+                android:type="linear"/> <!-- Change to match your app's dark theme -->
+            <corners android:radius="2dp" /> <!-- Slightly smaller radius to scale nicely -->
+        </shape>
+    </item>
+
+</layer-list>
